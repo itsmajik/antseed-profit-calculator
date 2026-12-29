@@ -1,6 +1,6 @@
 # Antseed Profit Calculator
 
-**[Open the calculator](https://itsmajik.github.io/1/)** · [Report an issue](https://github.com/itsmajik/1/issues)
+**[Open the calculator](https://itsmajik.github.io/antseed-profit-calculator/)** · [Report an issue](https://github.com/itsmajik/antseed-profit-calculator/issues)
 
 How much of your AI token revenue is left after supplier costs, the Antseed fee and hosting? Try your own prices, compare two scenarios and share the numbers with a link. No account, API key or installation needed.
 
